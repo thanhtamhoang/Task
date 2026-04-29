@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "irms"
+version = "0.1.0"
+description = "Intelligent Restaurant Management System (IRMS) - SOLID architecture sample"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "IRMS Team" }
+]
+dependencies = []
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
